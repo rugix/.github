@@ -35,6 +35,11 @@ A good pull request:
 A maintainer reviews every pull request from an external contributor before it
 is merged. We may ask for changes or for a design discussion first.
 
+AI review tools may also comment on your pull request. Treat their comments as
+hints about possible problems. A maintainer decides which of them you need to
+address, and a positive AI review does not mean that we will merge your pull
+request.
+
 ## AI Assistance
 
 If you used AI tools for your contribution, for example to write code, tests, or
