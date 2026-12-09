@@ -12,12 +12,11 @@ package, feature, or document says something more specific, follow that
 guidance. Commercial support can provide different response times and
 maintenance commitments.
 
-- **Tier 1: Core.** Rugix Ctrl, Rugix Bakery, Rugix Bundler, Rugix Admin,
-  official release artifacts, and the documentation of supported releases. We
-  investigate reproducible bugs, security issues, regressions, and
-  documentation problems within the documented scope of the project, and
-  prioritize them by severity, impact, available maintainer time, and project
-  scope.
+- **Tier 1: Core.** Rugix Ctrl, Rugix Bakery, Rugix Bundler, and Rugix Admin.
+  We investigate reproducible bugs, security issues, regressions, and
+  documentation problems in these components within the documented scope of
+  the project, and prioritize this work by severity, impact, available
+  maintainer time, and project scope.
 - **Tier 2: Maintained Integration.** Rugix-side integrations with third-party
   software, services, platforms, or APIs. We help with the Rugix integration
   code and its documentation, but not with the third-party product itself. If
