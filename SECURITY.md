@@ -10,13 +10,15 @@ This policy applies to all repositories of the
 
 ## Reporting a Vulnerability
 
-Rugix is developed by [Silitics](https://silitics.com), whose security team
-handles all reports. Email your report to **security@silitics.com**. To keep it
-confidential in transit, you can encrypt it with the [PGP key](#pgp-key) below.
+Report the vulnerability through GitHub's private vulnerability reporting: open
+the affected repository's security page and select **Report a vulnerability**.
+Only you and the maintainers can see the report, and we coordinate the fix and
+the advisory with you in the same place. Private vulnerability reporting is
+currently available only in repositories where it is enabled.
 
-Alternatively, if the affected repository offers GitHub's private vulnerability
-reporting, you can use **Report a vulnerability** on its security page. If it
-does not, use email.
+If the repository does not offer it, or you cannot use GitHub, email your report
+to **security@silitics.com**. Rugix is developed by
+[Silitics](https://silitics.com), whose security team handles all reports.
 
 To help us assess your report quickly, include:
 
@@ -58,24 +60,3 @@ component. To receive them, upgrade to the latest release.
 To learn about vulnerabilities in Rugix's dependencies, add the CycloneDX
 software bills of materials (SBOMs) that come with each core component's
 release to your vulnerability monitoring.
-
-## PGP Key
-
-```
------BEGIN PGP PUBLIC KEY BLOCK-----
-
-mDMEaR4VsRYJKwYBBAHaRw8BAQdALx1EaWIe3n4AKaZ5u6atvBjmMjjM1RV0thXy
-/sqbJUe0LlNpbGl0aWNzIFNlY3VyaXR5IFRlYW0gPHNlY3VyaXR5QHNpbGl0aWNz
-LmNvbT6ImQQTFgoAQRYhBFCEE5HqPt3CIZUDaZl4a0gzQ9lbBQJpHhWxAhsDBQkJ
-ZgGABQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheAAAoJEJl4a0gzQ9lb96gBAJTK
-H21kmqJA+WkNX8OFYWwbIInEhfRtw29zzdjRqrWXAQD70KCHtKV/mUKSBDsaJXQU
-5NQEKPS346a5NBtiktq0BLg4BGkeFbESCisGAQQBl1UBBQEBB0CJrcWCzo5V6y97
-rjhyXcCu4nxEWCJNRX3idiqD8xRdCwMBCAeIfgQYFgoAJhYhBFCEE5HqPt3CIZUD
-aZl4a0gzQ9lbBQJpHhWxAhsMBQkJZgGAAAoJEJl4a0gzQ9lb/IoA/3Rn4QlQeefj
-W39VCTdBXsNajoiZLYo72NYAePO2gB9sAP4zd2psZxjySrTMYr9sFj4WmjqnZx31
-EiF9t/Qb2fAnBg==
-=ILCx
------END PGP PUBLIC KEY BLOCK-----
-```
-
-Fingerprint: `5084 1391 EA3E DDC2 2195 0369 9978 6B48 3343 D95B`
