@@ -16,9 +16,8 @@ affected repository's security page and select **Report a vulnerability**. Only
 you and the maintainers can see the report, and we coordinate the fix and the
 advisory with you in the same place.
 
-If you cannot use GitHub, email your report to **security@silitics.com**. Rugix
-is developed by [Silitics](https://silitics.com), whose security team handles
-all reports.
+If you cannot use GitHub, email your report to **security@silitics.com**, the
+security contact of [Silitics](https://silitics.com), which develops Rugix.
 
 To help us assess your report quickly, include:
 
