@@ -21,8 +21,8 @@ provided on a best-effort basis without guaranteed response times.
 ## Security Issues
 
 Do not report security vulnerabilities publicly. Follow the
-[Rugix security policy](https://github.com/rugix/rugix/security/policy) to
-report them privately.
+[Rugix security policy](https://github.com/rugix/.github/blob/main/SECURITY.md)
+to report them privately.
 
 ## Commercial Support
 
