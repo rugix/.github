@@ -10,10 +10,11 @@ This policy applies to all repositories of the
 
 ## Reporting a Vulnerability
 
-Report the vulnerability through GitHub's private vulnerability reporting: open
-the affected repository's security page and select **Report a vulnerability**.
-Only you and the maintainers can see the report, and we coordinate the fix and
-the advisory with you in the same place.
+Report the vulnerability through GitHub's private vulnerability reporting, which
+is enabled for all public repositories of the Rugix organization: open the
+affected repository's security page and select **Report a vulnerability**. Only
+you and the maintainers can see the report, and we coordinate the fix and the
+advisory with you in the same place.
 
 If you cannot use GitHub, email your report to **security@silitics.com**. Rugix
 is developed by [Silitics](https://silitics.com), whose security team handles
