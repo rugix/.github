@@ -6,7 +6,7 @@ Rugix is an open-source toolkit for building and maintaining robust Linux-powere
 
 - **Fail-Safe System Updates**: Atomic A/B updates with automatic rollback on failure.
 - **Application Lifecycle Management**: Atomic deployment and rollback of [application workloads](https://rugix.org/docs/ctrl/application-management/).
-- **State Management**: Flexible state management inspired by container-based architectures.
+- **State Management**: Keeps devices on a known-good baseline, persisting only the state you declare.
 - **Efficient Delivery**: [Highly efficient delta updates](https://rugix.org/blog/efficient-delta-updates) minimizing bandwidth.
 - **Secure Updates**: Cryptographic verification _before_ installing anything anywhere.
 - **Compatibility Checks**: Verifies that system and application updates are compatible before installation.
