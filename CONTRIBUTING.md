@@ -10,7 +10,7 @@ Small fixes and minor improvements, such as bug fixes, documentation
 corrections, and small enhancements of existing features, can go directly into a
 pull request.
 
-Discuss major changes, new features, and new dependencies in an issue or in
+Discuss major changes and new features in an issue or in
 [GitHub Discussions](https://github.com/orgs/rugix/discussions) before you start
 working on them. Such changes affect the long-term maintenance of Rugix, and
 agreeing on the approach first saves you from work that we cannot merge.
