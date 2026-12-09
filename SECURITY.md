@@ -40,8 +40,7 @@ If the vulnerability is in third-party software that Rugix uses, please also
 report it privately to the maintainers of that software.
 
 For bugs, feature requests, and questions, see the
-[support policy](https://github.com/rugix/.github/blob/main/SUPPORT.md)
-instead.
+[support policy](https://github.com/rugix/.github/blob/main/SUPPORT.md) instead.
 
 ## What to Expect
 
@@ -49,11 +48,11 @@ For every report, we confirm receipt within three business days and send you an
 initial assessment within seven business days.
 
 If we confirm the vulnerability, we keep you informed about our progress and
-agree with you on a disclosure date. Please keep the details private until
-then. Once a fix is released, we publish a GitHub security advisory in the
-affected repository on the agreed date. It describes the vulnerability, the
-affected and fixed versions, and available mitigations. We credit you in the
-advisory unless you prefer to stay anonymous.
+agree with you on a disclosure date. Please keep the details private until then.
+Once a fix is released, we publish a GitHub security advisory in the affected
+repository on the agreed date. It describes the vulnerability, the affected and
+fixed versions, and available mitigations. We credit you in the advisory unless
+you prefer to stay anonymous.
 
 We prioritize fixes for the
 [core components](https://github.com/rugix/.github/blob/main/SUPPORT.md#support-tiers),
@@ -67,5 +66,5 @@ We release security fixes only for the newest minor release line of each core
 component. To receive them, upgrade to the latest release.
 
 To learn about vulnerabilities in Rugix's dependencies, add the CycloneDX
-software bills of materials (SBOMs) that come with each core component's
-release to your vulnerability monitoring.
+software bills of materials (SBOMs) that come with each core component's release
+to your vulnerability monitoring.
