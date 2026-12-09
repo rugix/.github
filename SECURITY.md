@@ -19,6 +19,16 @@ advisory with you in the same place.
 If you cannot use GitHub, email your report to **security@silitics.com**, the
 security contact of [Silitics](https://silitics.com), which develops Rugix.
 
+Before you report, check the security model of the affected product, if it has
+one, in the `SECURITY-MODEL.md` file at the root of its repository. The model
+states which threats the product addresses and which assumptions it makes about
+its environment, for example, that the key used to sign updates stays secret.
+The most useful reports show how an attacker can break a guarantee that the
+model makes. Issues that rely on an assumption the model rules out, such as an
+attacker who already holds the signing key, are usually outside Rugix's scope.
+If a product has no security model yet, or if you are unsure, report the issue
+anyway.
+
 To help us assess your report quickly, include:
 
 - the affected repository, component, and versions,
@@ -46,10 +56,10 @@ affected and fixed versions, and available mitigations. We credit you in the
 advisory unless you prefer to stay anonymous.
 
 We prioritize fixes for the
-[core components](https://rugix.org/support-commitment#tier-core), such as Rugix
-Ctrl, Rugix Bakery, and Rugix Admin. Examples, templates, and experiments are
-not intended for production use, so we fix vulnerabilities in them on a
-best-effort basis.
+[core components](https://github.com/rugix/.github/blob/main/SUPPORT.md#support-tiers),
+such as Rugix Ctrl, Rugix Bakery, and Rugix Admin. Examples, templates, and
+experiments are not intended for production use, so we fix vulnerabilities in
+them on a best-effort basis.
 
 ## Supported Versions
 
